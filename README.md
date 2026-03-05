@@ -1,16 +1,86 @@
-## Hi there 👋
+# 👋 Hi, I'm RAMSEY (MCCREARY25)
 
-<!--
-**MCCREARY25/MCCREARY25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Software Engineer  
+🌍 Based in Kenya  
+🧠 Backend Architecture • Secure APIs • Scalable Systems • Modern Frontend  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+
+I build scalable, secure, and production-ready web applications.  
+Strong focus on backend systems, authentication, payment integrations, and clean architecture.
+
+Passionate about:
+- Secure system design
+- Full-stack engineering
+- API development (REST & GraphQL)
+- Database optimization
+- Modern UI/UX
+
+---
+
+## 🛠 Tech Stack
+
+### 🌐 Frontend
+HTML5 • CSS3 • JavaScript  
+React • Vue • Angular  
+TailwindCSS • Bootstrap • jQuery  
+
+### ⚙ Backend
+Node.js • PHP • Python • Ruby • Java  
+
+### 🗄 Databases
+MySQL • MongoDB • PostgreSQL  
+
+### 🔌 APIs
+REST • GraphQL  
+
+---
+
+## 🔐 Core Strengths
+
+✔ Authentication Systems (JWT, Role-Based Access Control)  
+✔ Payment Integrations (Stripe, PayPal, Crypto)  
+✔ Full CRUD Systems  
+✔ Admin/User Privilege Systems  
+✔ Secure Backend Architecture  
+✔ Scalable Database Design  
+
+---
+
+## 🚀 Featured Projects
+
+🔹 Secure NASA-Style Backend (Node + PostgreSQL + RBAC)  
+🔹 Car Selling Platform (PHP + MySQL + Admin Approval System)  
+🔹 Full Stack Bookstore (React + Node + PostgreSQL)  
+🔹 Authentication & Role-Based System (JWT + Protected Routes)  
+
+---
+
+## 📊 GitHub Stats
+
+![Ramsey's GitHub stats](https://github-readme-stats.vercel.app/api?username=MCCREARY25&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MCCREARY25&layout=compact&theme=tokyonight)
+
+---
+
+## 🌱 Currently Improving
+
+- System Design
+- Distributed Systems
+- Cloud Deployment (Docker, VPS)
+- Advanced Security Practices
+
+---
+
+## 📫 Let's Connect
+
+💼 Open to collaborations & remote opportunities  
+📧 Add your professional email here  
+🔗 Add LinkedIn here  
+
+---
+
+> "I don't just build apps — I engineer scalable systems."
