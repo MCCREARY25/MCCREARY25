@@ -51,8 +51,8 @@ REST • GraphQL
 
 ## 🚀 Featured Projects
 
-🔹 Secure NASA-Style Backend (Node + PostgreSQL + RBAC)  
-🔹 Car Selling Platform (PHP + MySQL + Admin Approval System)  
+🔹 Secure Backend (Node + PostgreSQL + RBAC)  
+🔹 Selling Platforms (PHP + MySQL + Admin Approval System)  
 🔹 Full Stack Bookstore (React + Node + PostgreSQL)  
 🔹 Authentication & Role-Based System (JWT + Protected Routes)  
 
@@ -78,8 +78,8 @@ REST • GraphQL
 ## 📫 Let's Connect
 
 💼 Open to collaborations & remote opportunities  
-📧 Add your professional email here  
-🔗 Add LinkedIn here  
+mccrearymakari@gmail.com  
+https://www.linkedin.com/in/ramsey-makari-167a863a7
 
 ---
 
