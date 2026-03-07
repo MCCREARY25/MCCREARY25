@@ -58,13 +58,6 @@ REST • GraphQL
 
 ---
 
-## 📊 GitHub Stats
-
-![Ramsey's GitHub stats](https://github-readme-stats.vercel.app/api?username=MCCREARY25&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MCCREARY25&layout=compact&theme=tokyonight)
-
----
 
 ## 🌱 Currently Improving
 
