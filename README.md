@@ -73,6 +73,7 @@ REST • GraphQL
 💼 Open to collaborations & remote opportunities  
 mccrearymakari@gmail.com  
 https://www.linkedin.com/in/ramsey-makari-167a863a7
+GitHub: https://github.com/MCCREARY25
 
 ---
 
