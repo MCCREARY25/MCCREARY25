@@ -28,7 +28,7 @@ React • Vue • Angular
 TailwindCSS • Bootstrap • jQuery  
 
 ### ⚙ Backend
-Node.js • PHP • Python • Ruby • Java  
+Node.js • PHP • Python • Ruby • Java   • Go
 
 ### 🗄 Databases
 MySQL • MongoDB • PostgreSQL  
