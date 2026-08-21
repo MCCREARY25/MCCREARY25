@@ -1,4 +1,4 @@
-# 👋 Hi, I'm RAMSEY (MCCREARY25)
+# 👋 Hi, I'm RAMSEY (makari25)
 
 🚀 Full Stack Software Engineer  
 🌍 Based in Kenya  
@@ -73,7 +73,7 @@ REST • GraphQL
 💼 Open to collaborations & remote opportunities  
 mccrearymakari@gmail.com  
 https://www.linkedin.com/in/ramsey-makari-167a863a7
-GitHub: https://github.com/MCCREARY25
+GitHub: https://github.com/makari25
 
 ---
 
